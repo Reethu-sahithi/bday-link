@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html>
+<head>
+  <title>Happy Birthday</title>
+  <style>
+    body {
+      margin: 0;
+      height: 100vh;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      background: linear-gradient(120deg, #ff9a9e, #fad0c4);
+      font-family: Arial, sans-serif;
+      animation: bgMove 6s infinite alternate;
+    }
+
+    @keyframes bgMove {
+      from { filter: hue-rotate(0deg); }
+      to { filter: hue-rotate(40deg); }
+    }
+
+    .card {
+      background: white;
+      padding: 20px;
+      border-radius: 16px;
+      text-align: center;
+      box-shadow: 0 10px 25px rgba(0,0,0,0.3);
+      animation: pop 1s ease;
+    }
+
+    @keyframes pop {
+      0% { transform: scale(0.5); opacity: 0; }
+      100% { transform: scale(1); opacity: 1; }
+    }
+
+    img {
+      width: 220px;
+      border-radius: 14px;
+      margin-bottom: 15px;
+    }
+
+    h1 {
+      color: #ff4d6d;
+    }
+  </style>
+</head>
+
+<body onload="alert('🎉 Happy Birthday Rama Krishna 🎂')">
+
+  <div class="card">
+    <h1>Happy Birthday<br>Rama Krishna 🎂</h1>
+    <p>Wishing you happiness, health & love always 💖</p>
+  </div>
+
+</body>
+</html>
